@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="260" viewBox="0 0 896 260" role="img" aria-label="Arsitektur dan Stack Inti Hannif Risky">
+  <defs>
+    <radialGradient id="spotCore" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#111620" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spotNeutral" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#111620" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Card 1: Core Backend -->
+  <rect x="0" y="0" width="438" height="120" rx="14" fill="#111620" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="0" y="0" width="438" height="120" rx="14" fill="url(#spotCore)"/>
+  <line x1="90" y1="0.5" x2="348" y2="0.5" stroke="#FFB020" stroke-width="1.5" stroke-opacity="0.85"/>
+  <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#F59E0B">01 / BACKEND &amp; DATA  ·  CORE</text>
+  <text x="22" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#F3F4F6">Java 21  ·  Spring Boot 3  ·  Spring Security  ·  JWT</text>
+  <text x="22" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D1D5DB">PostgreSQL + PostGIS  ·  Flyway  ·  Redis  ·  MinIO S3</text>
+  <text x="22" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9CA3AF">JPA / Hibernate  ·  Swagger / OpenAPI  ·  Multi-Tenant</text>
+
+  <!-- Card 2: Frontend & SSR -->
+  <rect x="458" y="0" width="438" height="120" rx="14" fill="#111620" stroke="#262C36" stroke-width="1"/>
+  <rect x="458" y="0" width="438" height="120" rx="14" fill="url(#spotNeutral)"/>
+  <text x="480" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#E5E7EB">02 / FRONTEND &amp; HYBRID SSR</text>
+  <text x="480" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#F3F4F6">TypeScript  ·  React (18/19)  ·  Astro SSR + Islands</text>
+  <text x="480" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D1D5DB">SvelteKit 2  ·  Next.js  ·  Tailwind CSS  ·  Vite</text>
+  <text x="480" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9CA3AF">Leaflet (GIS)  ·  Radix / Lucide  ·  SEO-First HTML</text>
+
+  <!-- Card 3: DevOps & Infra -->
+  <rect x="0" y="140" width="438" height="120" rx="14" fill="#111620" stroke="#262C36" stroke-width="1"/>
+  <rect x="0" y="140" width="438" height="120" rx="14" fill="url(#spotNeutral)"/>
+  <text x="22" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#E5E7EB">03 / DEVOPS &amp; SELF-HOSTED INFRA</text>
+  <text x="22" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#F3F4F6">Docker  ·  Docker Compose  ·  GitHub Actions CI/CD</text>
+  <text x="22" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D1D5DB">Linux VPS  ·  Cloudflare Tunnel  ·  Keycloak SSO</text>
+  <text x="22" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9CA3AF">Portainer  ·  Git  ·  Docsify  ·  Zero-Downtime Rollout</text>
+
+  <!-- Card 4: Automation, AI & Media -->
+  <rect x="458" y="140" width="438" height="120" rx="14" fill="#111620" stroke="#262C36" stroke-width="1"/>
+  <rect x="458" y="140" width="438" height="120" rx="14" fill="url(#spotNeutral)"/>
+  <text x="480" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#E5E7EB">04 / OTOMASI, AI &amp; MEDIA LAB</text>
+  <text x="480" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#F3F4F6">Node.js  ·  Express.js  ·  Python  ·  FastAPI</text>
+  <text x="480" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#D1D5DB">whatsapp-web.js  ·  Puppeteer  ·  Gemini / Ollama</text>
+  <text x="480" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9CA3AF">OpenCV + MediaPipe  ·  Remotion + Three.js  ·  OBS WS</text>
+</svg>

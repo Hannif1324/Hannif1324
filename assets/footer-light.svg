@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="96" viewBox="0 0 896 96" role="img" aria-label="Kontak langsung Hannif Risky">
+  <defs>
+    <radialGradient id="footGlowL" cx="92%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="896" height="96" rx="14" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1"/>
+  <rect width="896" height="96" rx="14" fill="url(#footGlowL)"/>
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#B45309">
+    MARI BERKOLABORASI
+  </text>
+  <text x="28" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600" fill="#0F172A">
+    Terbuka untuk rekrutmen, proyek klien &amp; diskusi teknis komunitas.
+  </text>
+  <text x="868" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0F172A">
+    infohanns@gmail.com  ·  WA 0881-2125-819
+  </text>
+  <text x="868" y="66" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#B45309">
+    IG @hanns.me  ·  hannif1324.github.io
+  </text>
+</svg>
