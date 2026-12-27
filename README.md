@@ -23,10 +23,34 @@
 <br />
 
 <div align="center">
-  <a href="https://hannif1324.github.io"><img src="https://img.shields.io/badge/Portofolio_Web-F59E0B?style=for-the-badge&logo=googlechrome&logoColor=0B0D12" alt="Portofolio Web" /></a>
-  <a href="https://wa.me/628812125819"><img src="https://img.shields.io/badge/WhatsApp-0881--2125--819-131822?style=for-the-badge&logo=whatsapp&logoColor=10B981" alt="WhatsApp" /></a>
-  <a href="mailto:infohanns@gmail.com"><img src="https://img.shields.io/badge/Email-infohanns%40gmail.com-131822?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" /></a>
-  <a href="https://instagram.com/hanns.me"><img src="https://img.shields.io/badge/Instagram-%40hanns.me-131822?style=for-the-badge&logo=instagram&logoColor=E5E7EB" alt="Instagram" /></a>
+  <a href="https://hannif1324.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-web-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badge-web-light.svg" />
+      <img alt="Portofolio Web" src="./assets/badge-web-dark.svg" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://wa.me/628812125819">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-wa-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badge-wa-light.svg" />
+      <img alt="WhatsApp 0881-2125-819" src="./assets/badge-wa-dark.svg" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="mailto:infohanns@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badge-email-light.svg" />
+      <img alt="Email infohanns@gmail.com" src="./assets/badge-email-dark.svg" height="34" />
+    </picture>
+  </a>&nbsp;
+  <a href="https://instagram.com/hanns.me">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/badge-ig-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/badge-ig-light.svg" />
+      <img alt="Instagram @hanns.me" src="./assets/badge-ig-dark.svg" height="34" />
+    </picture>
+  </a>
 </div>
 
 ---
